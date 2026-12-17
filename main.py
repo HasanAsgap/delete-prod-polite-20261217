@@ -1,4 +1,7 @@
-"""Write one polite note left after an accidental production deletion."""
+"""Write one polite, funny note left after an accidental production deletion.
+
+The single line stays within the 200-character entry limit.
+"""
 
 from pathlib import Path
 
