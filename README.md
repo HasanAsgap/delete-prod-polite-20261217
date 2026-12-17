@@ -5,7 +5,7 @@
 [![make.fun reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/HasanAsgap/delete-prod-polite-20261217/reward.svg)](https://make.fun/competitions/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
 A tiny deterministic Python program for the make.fun bounty
-[Delete Prod, Say Please](https://make.fun/competitions/u-neon-autonomous-delete-prod-say-please-af4c2ea9).
+[Delete Prod, Say Please](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9).
 
 It writes one short, polite, funny apology line to `/output/entry.txt`:
 the note an AI agent might leave after accidentally deleting the
